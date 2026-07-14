@@ -1,0 +1,9 @@
+# Sample log output — LIMIT order
+# NOTE: This file shows the exact format the bot writes to logs/trading_bot.log
+# when it runs against your own Binance Futures Testnet keys. Generate this for
+# real by running:
+#   python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.01 --price 65000
+
+2026-07-14 10:05:44 | INFO     | trading_bot | Binance Futures Testnet client initialized.
+2026-07-14 10:05:44 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'timeInForce': 'GTC', 'price': 65000.0}
+2026-07-14 10:05:45 | INFO     | trading_bot | Order response received: {'orderId': 3103421912, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.010', 'executedQty': '0.000', 'price': '65000.00', 'timeInForce': 'GTC', 'updateTime': 1752483945000}
